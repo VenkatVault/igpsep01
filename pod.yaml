@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: abc-pod
+  labels:
+    app: abc
+spec:
+  containers:
+  - name: abc-container
+    image: jsachdev07/ABCtechnologies:1
